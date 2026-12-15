@@ -10,7 +10,7 @@
     <ItemGroup>
       <PackageReference Include="AWSSDK.Extensions.NETCore.Setup" Version="4.1.0.8" />
       <PackageReference Include="Microsoft.Extensions.Configuration" Version="11.0.1" />
-      <PackageReference Include="Microsoft.Extensions.Configuration.EnvironmentVariables" Version="10.0.14" />
+      <PackageReference Include="Microsoft.Extensions.Configuration.EnvironmentVariables" Version="11.0.1" />
       <PackageReference Include="Microsoft.Extensions.Configuration.Json" Version="11.0.1" />
       <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="11.0.1" />
       <PackageReference Include="Microsoft.Extensions.Logging" Version="11.0.1" />
